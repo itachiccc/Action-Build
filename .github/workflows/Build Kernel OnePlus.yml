@@ -119,7 +119,7 @@ on:
         type: string
         description: "自定义内核后缀(不输入使用RAND_STR或-1关闭)//Custom kernel suffix (Leave blank to use RAND_STR, or -1 to disable)"
         required: false
-        default: "8-style-g9k9d8-4k"
+        default: "8-style-a98u3k-4k"
       RESUBLEVEL:
         description: "自定义内核等级欺骗(SUBLEVEL)//Custom kernel SUBLEVEL spoofing"
         required: false
@@ -148,7 +148,7 @@ on:
         type: boolean
         description: "是否添加NoMount挂载元模块？//Add NoMount metamodule?"
         required: true
-        default: false
+        default: true
       UNICODE_BYPASS:
         type: boolean
         description: "是否添加Unicode不可见字码点绕过读取漏洞修复？//Add patch for Unicode invisible code point read bypass vulnerability?"
